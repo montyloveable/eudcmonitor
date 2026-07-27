@@ -1,5 +1,5 @@
 {
-  "updated": "2026-07-20",
+  "updated": "2026-07-27",
   "countries": [
     {
       "code": "IE",
@@ -23,7 +23,7 @@
       "code": "DE",
       "x": 330,
       "y": 230,
-      "count": 4
+      "count": 6
     },
     {
       "code": "FR",

@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-07-27",
+    "title": "Briefing 27/07/2026",
+    "url": "#",
+    "summary": "In Scotland, the consultation on ILI Group's £5bn, 600 MW Cato data centre at Auchtertool, Fife closed on 24 July with more than 1,200 objections lodged on Fife Council's planning portal — with several hundred more expected to register — alongside a holding objection from environmental regulator SEPA and an objection from Auchtertool Community Council, which called the application 'ill-conceived and inappropriate'. A petition against the project has passed 8,000 signatures, and over 2,500 have signed a separate petition for a Scotland-wide moratorium. It follows the SNP's National Council vote on 10 July backing a temporary moratorium on hyperscale AI data centres — the largest party in the Scottish Parliament joining the Scottish Greens and the Edinburgh and East Ayrshire councils, with the Scottish Government confirming it is considering 'a potential pause on applications'. In Germany, ZDF reported that citizen protest has put Edgeconnex's planned data centre in Maintal, east of Frankfurt, on ice over the large gas-fired power plant intended to supply it — campaigners calculate the site would emit 72% of Frankfurt Airport's emissions on 0.5% of its area — while in nearby Birstein a citizens' initiative fighting a gas plant for another planned data centre has gone as far as founding its own political party. And in Ireland, the cost of the planning deadlock was quantified: the Irish Times reported Vantage faces a €152m compensation bill to tenants over its delayed Dublin data centre project.",
+    "sources": [
+      {
+        "label": "DCR — 1,200+ Fife objections",
+        "url": "https://datacentrereview.com/2026/07/more-than-1200-objections-lodged-against-5bn-fife-data-centre/"
+      },
+      {
+        "label": "Central Fife Times — SEPA objection",
+        "url": "https://www.centralfifetimes.com/news/26285976.sepa-launches-auchtertool-data-centre-objection/"
+      },
+      {
+        "label": "DCR — SNP backs temporary ban",
+        "url": "https://datacentrereview.com/2026/07/snp-backs-calls-for-temporary-ban-on-ai-data-centre-developments-in-scotland/"
+      },
+      {
+        "label": "ZDF — Maintal & Birstein",
+        "url": "https://www.zdfheute.de/wirtschaft/rechenzentrum-maintal-birstein-protest-gaskraftwerk-100.html"
+      },
+      {
+        "label": "The Irish Times — Vantage €152m",
+        "url": "https://www.irishtimes.com/business/2026/07/24/vantage-faces-152m-compensation-bill-to-tenants-over-delayed-dublin-data-centre-project/"
+      }
+    ]
+  },
+  {
     "date": "2026-07-20",
     "title": "Briefing 20/07/2026",
     "url": "#",
