@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-10-01",
+    "title": "Briefing 01/10/2026",
+    "url": "#",
+    "summary": "In Scotland, MSPs voted on 16 September against an outright moratorium on AI data centres but backed a 12-month pause on planning and consent decisions while ministers write national guidance — the same night Falkirk Council held a pre-determination hearing on Apatura's 300 MW Larbert scheme, which has drawn 7,166 objections against 83 in support. Within two weeks the pause was tested: on 29 September CX Tech lodged plans with Dumfries and Galloway Council for eight 120 MW data centres beside the old Chapelcross nuclear site, a campus reported at 1,000 MW; Action to Protect Rural Scotland called the timing 'a cynical move', and a local 'Say NO to Chapelcross AI Data Centre' campaign says residents have four weeks to work through 166 documents. At Westminster, Prime Minister Andy Burnham told Labour MP Ian Lavery at PMQs that 'at this point, I will not go as far as a moratorium', after Lavery raised three proposed data centres around Sleekburn and Cambois in the North East AI Growth Zone; an early day motion for a national moratorium has 24 signatures. In north Devon, around 200 people protested outside a Torridge District Council meeting on 21 September against Xlinks' 850-acre AI data centre and battery campus near Great Torrington. In Ireland, Kildare County Council on 28 September rejected, by 22 votes to 11 with seven abstentions, two motions seeking to review or remove zoning that reserves land at Jigginstown and Maudlins in Naas exclusively for data centres — land where Microsoft confirmed campus plans in 2023 but has yet to apply; the Kildare Data Centre Awareness Campaign said 'this is only the beginning', and An Coimisiún Pleanála is due to rule by January on the appeal against Herbata's €3bn Naas complex. In France, the mayor of Étrechet, Florence Laurent, resigned on 15 September, days after three deputy mayors and a councillor, over Google's planned ~195-hectare data centre in the Ozans business zone near Châteauroux — the resigning officials said the commune had no real means to influence the project or guarantee its transparency, while public consultation is not due until November–December 2026. In Poland, residents protested on 16 September at the Sien Real (Budimex/Ferrovial) construction site in Piaseczno, now described as a ~70 MW, four-building campus, gathering at least 261 signatures for a referral to the Ombudsman and signalling administrative challenges. In Austria, the citizens' initiative against Google's AI data centre at Kronstorf, backed by a petition of nearly 58,000 signatures, marched in Linz on 11 September demanding a full risk review. We found no verified new Nordic case this month.",
+    "sources": [
+      {
+        "label": "Resultsense — MSPs back 12-month pause; Larbert hearing",
+        "url": "https://www.resultsense.com/news/2026-09-18-holyrood-data-centre-pause-larbert/"
+      },
+      {
+        "label": "Resultsense — Chapelcross 1,000MW plan tests Holyrood's pause",
+        "url": "https://www.resultsense.com/news/2026-09-30-chapelcross-data-centre-application/"
+      },
+      {
+        "label": "Data Centre Review — Burnham rejects moratorium",
+        "url": "https://datacentrereview.com/2026/09/burnham-rejects-proposals-for-data-centre-moratorium/"
+      },
+      {
+        "label": "Resultsense — Protest against Xlinks' Devon AI campus",
+        "url": "https://www.resultsense.com/news/2026-09-22-devon-xlinks-data-centre-protest/"
+      },
+      {
+        "label": "The Irish Times — Kildare council rejects zoning motions",
+        "url": "https://www.irishtimes.com/ireland/2026/09/29/data-centre-protesters-vow-to-fight-on-as-kildare-county-council-rejects-zoning-motions/"
+      },
+      {
+        "label": "Korben (via 01net) — Five Étrechet councillors resign over Google data centre",
+        "url": "https://korben.info/google-son-data-center-fait-demissionner-cinq-elus-a-etrechet.html"
+      },
+      {
+        "label": "France 3 Centre-Val de Loire — Mayor resigns",
+        "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre/data-center-geant-de-google-la-maire-demissionne-a-son-tour-apres-quatre-autres-elus-3417248.html"
+      },
+      {
+        "label": "Radio Wnet — Piaseczno protest",
+        "url": "https://wnet.fm/2026/09/17/gigantyczne-centrum-danych-pod-domami-mieszkancy-piaseczna-protestuja-chcemy-zatrzymac-te-inwestycje"
+      },
+      {
+        "label": "MeinBezirk — Kronstorf demonstration in Linz",
+        "url": "https://www.meinbezirk.at/linz/c-lokales/demo-gegen-ki-rechenzentrum-in-kronstorf-am-11-september-in-linz_a8884001"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-24",
+    "title": "Briefing 24/08/2026",
+    "url": "#",
+    "summary": "Scottish Ministers have overruled Fife Council's screening opinion and directed that a full Environmental Impact Assessment is required for ILI Group's £5bn, 600 MW Cato AI data centre at Auchtertool — a decision confirmed on 18 August that pushes the application back by months. Fife Council's head of planning, climate and sustainability, Pam Ewen, said the applicant will now be asked to submit an EIA, after which there will be a further period of public consultation, and confirmed that \"at least one other council has received a similar direction\", calling on Scottish Ministers to review the related regulations \"to provide greater clarity nationally and consistency for communities and developers\". The direction follows more than 1,200 objections on the planning portal, an 8,000-signature petition against the Auchtertool scheme and 2,500 signatures for a Scotland-wide moratorium; the Auchtertool Action Group welcomed the ruling on 20 August but said \"our campaign is not over\". In Poland, a new front opened on the edge of Warsaw: DCD reported on 14 August that residents of Piaseczno and Józefosław are protesting a four-building data centre from Sien Real — a joint venture of Polish contractor Budimex and Spain's Ferrovial — on a 45,305 sqm plot, after Budimex confirmed to Gazeta Wyborcza that the site's water use would equal that of a housing estate of up to 3,000 people. The scheme was consented in 2024 and its environmental impact assessment lists 49 generators and four 320 m³ diesel tanks, implying roughly 118 MW of standby capacity. Locals had already petitioned over evening water-pressure drops in Józefosław; construction is expected to start in 2027. Water, not power, is the binding constraint in this one — and it is the second Polish case the Monitor is tracking.",
+    "sources": [
+      {
+        "label": "Fife Today — Scottish Government EIA direction",
+        "url": "https://www.fifetoday.co.uk/news/politics/council/scottish-government-decision-on-fife-ai-data-centre-will-mean-delay-8926430"
+      },
+      {
+        "label": "Fife Today — EIA ruling welcomed",
+        "url": "https://www.fifetoday.co.uk/news/people/scottish-government-ruling-on-assessment-into-vast-auchtertool-ai-data-centre-welcomed-8925732"
+      },
+      {
+        "label": "Deadline News — “Our campaign is not over”",
+        "url": "https://www.deadlinenews.co.uk/2026/08/20/our-campaign-is-not-over-auchtertool-action-group-reacts-to-government-data-centre-call/"
+      },
+      {
+        "label": "DCD — Warsaw suburb data centre sparks protests",
+        "url": "https://www.datacenterdynamics.com/en/news/data-center-planned-for-suburb-in-warsaw-poland-sparks-protests/"
+      }
+    ]
+  },
+  {
     "date": "2026-07-27",
     "title": "Briefing 27/07/2026",
     "url": "#",

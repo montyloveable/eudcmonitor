@@ -1,17 +1,17 @@
 {
-  "updated": "2026-07-27",
+  "updated": "2026-10-01",
   "countries": [
     {
       "code": "IE",
       "x": 118,
       "y": 170,
-      "count": 2
+      "count": 3
     },
     {
       "code": "UK",
       "x": 202,
       "y": 150,
-      "count": 6
+      "count": 7
     },
     {
       "code": "NL",
@@ -29,7 +29,7 @@
       "code": "FR",
       "x": 250,
       "y": 280,
-      "count": 10
+      "count": 11
     },
     {
       "code": "ES",
@@ -59,7 +59,7 @@
       "code": "PL",
       "x": 400,
       "y": 210,
-      "count": 1
+      "count": 2
     }
   ]
 }
