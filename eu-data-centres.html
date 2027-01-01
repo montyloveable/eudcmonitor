@@ -54,6 +54,12 @@
   td{padding:10px 14px;text-align:right;border-bottom:1px solid #ddd;font-variant-numeric:tabular-nums}
   tbody tr:nth-child(even){background:#f7f6f1}tfoot td{font-weight:800;border-top:3px solid var(--ink)}
   .method{max-width:44em;padding-bottom:70px}.method h2{font-size:1.3rem;font-weight:800;margin:26px 0 8px}.method p{margin-bottom:12px}
+  .sites h2{font-size:1.6rem;font-weight:800;margin:10px 0 8px}.sites>p{max-width:44em;margin-bottom:12px}
+  .filters{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 10px}.filters label{font-weight:700;font-size:.9rem;flex:1 1 240px}
+  .filters input,.filters select{display:block;width:100%;margin-top:5px;font:inherit;font-weight:400;padding:11px 12px;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
+  #st th,#st td{text-align:left}#st th{color:var(--yellow);font-size:.9rem;padding:12px 14px}#st td{overflow-wrap:anywhere}#st td.none{color:#6b6b6b}#st a{color:var(--navy)}
+  #more{margin:0 14px 10px 0}#sn{font-weight:700;margin:6px 0}
+  @media(max-width:640px){#st{min-width:0}#st thead{display:none}#st tr{display:block;padding:10px 0;border-bottom:1px solid #ddd}#st td{display:block;border:0;padding:2px 12px}#st td:first-child{font-weight:700}}
 </style>
 </head>
 <body>
@@ -118,13 +124,25 @@
 <tfoot><tr><td>EU total</td><td>2,161</td><td>770</td><td>36%</td><td>1,304</td><td id="tt">–</td></tr></tfoot>
 </table>
 </div>
+<section class="sites" id="sites">
+  <h2>Find a data centre</h2>
+  <p>All 1,304 EU sites mapped in OpenStreetMap as of 29 October 2026. Volunteers map these, so some sites are missing and some details may be out of date. 321 have no name and 438 have no operator listed. A listing here does not mean a site is opposed or contested.</p>
+  <div class="filters">
+    <label>Search by name or operator<input id="q" type="search" autocomplete="off"></label>
+    <label>Country<select id="cc"><option value="">All countries</option><option value="AT">Austria (15)</option><option value="BE">Belgium (43)</option><option value="BG">Bulgaria (7)</option><option value="HR">Croatia (13)</option><option value="CZ">Czechia (23)</option><option value="DK">Denmark (22)</option><option value="EE">Estonia (1)</option><option value="FI">Finland (32)</option><option value="FR">France (361)</option><option value="DE">Germany (283)</option><option value="GR">Greece (8)</option><option value="HU">Hungary (22)</option><option value="IE">Ireland (94)</option><option value="IT">Italy (67)</option><option value="LV">Latvia (5)</option><option value="LT">Lithuania (5)</option><option value="LU">Luxembourg (10)</option><option value="NL">Netherlands (156)</option><option value="PL">Poland (29)</option><option value="PT">Portugal (16)</option><option value="RO">Romania (5)</option><option value="SK">Slovakia (5)</option><option value="SI">Slovenia (3)</option><option value="ES">Spain (47)</option><option value="SE">Sweden (32)</option></select></label>
+  </div>
+  <p id="sn" role="status">Loading the list…</p>
+  <div class="tw"><table id="st"><thead><tr><th scope="col">Site</th><th scope="col">Operator</th><th scope="col">Country</th><th scope="col">Map</th></tr></thead><tbody></tbody></table></div>
+  <p><button class="btn" id="more" hidden>Show 50 more</button> <a href="eu-data-centre-sites.csv" download>Download the full list (CSV)</a></p>
+  <p>Data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, extracted by <a href="https://kuldeep.cc/data/datacenters/existing">Kuldeep Paul</a>. We kept the EU entries only. You may reuse this list under the same <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>, with credit.</p>
+</section>
 <section class="method">
   <h2>How to read this</h2>
   <p>The columns measure different things, so don't add them together. The Commission's estimate covers sites large enough to report: 500 kW and above in most countries, 300 kW in Germany. OpenStreetMap is mapped by volunteers and has no size limit, so it runs higher than the estimate in France and Hungary and well below it in most other countries. A dash means no figure.</p>
   <p>"Contested cases" are the ones in our own tracker. They include proposed projects and national rules as well as existing sites, so they are not a share of the totals. The tracker also covers the UK and Norway, which are outside the EU and not in this table.</p>
   <h2>Sources</h2>
   <p><a href="https://op.europa.eu/o/opportal-service/download-handler?identifier=83be4c3e-5c79-11f0-a9d0-01aa75ed71a1&amp;format=PDF&amp;language=en&amp;productionSystem=cellar">European Commission, Assessment of the energy performance and sustainability of data centres in EU</a> (July 2025), Table 13: estimated and reporting data centres. The Commission based its estimates mainly on a commercial directory and input from national associations.</p>
-  <p><a href="https://kuldeep.cc/data/datacenters/existing">Kuldeep Paul, Map of existing data centers</a> (29 October 2026): country counts of sites mapped in OpenStreetMap. Data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License.</p>
+  <p><a href="https://kuldeep.cc/data/datacenters/existing">Kuldeep Paul, Map of existing data centers</a> (29 October 2026): sites mapped in OpenStreetMap, used for the country counts and the site list. Data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License.</p>
   <p>Spotted an error, or know a better open source? <a href="mailto:eudcmon@gmail.com">Email us</a>.</p>
 </section>
 </main>
@@ -155,6 +173,17 @@ document.querySelectorAll("#dc th button").forEach((b,i)=>{let up=i===0;b.addEve
   b.parentElement.setAttribute("aria-sort",i?(rev?"ascending":"descending"):(up?"ascending":"descending"));
   if(i===0)up=!up;rs.forEach(r=>tb.appendChild(r));
 });});
+const N={};document.querySelectorAll("#cc option").forEach(o=>{if(o.value)N[o.value]=o.textContent.replace(/ \(\d+\)$/,"")});
+const stb=document.querySelector("#st tbody"),sn=document.getElementById("sn"),q=document.getElementById("q"),cc=document.getElementById("cc"),more=document.getElementById("more");
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let all=[],hit=[],shown=0;
+function add(){const f=document.createDocumentFragment();hit.slice(shown,shown+50).forEach(s=>{const r=document.createElement("tr");
+  [[s[0],"Unnamed site"],[s[1],"Operator not listed"],[N[s[2]],""]].forEach(([v,e])=>{const c=document.createElement("td");c.textContent=v||e;if(!v)c.className="none";r.appendChild(c)});
+  const c=document.createElement("td"),a=document.createElement("a");a.href="https://www.openstreetmap.org/"+s[3];a.textContent="View on map";a.rel="noopener";a.target="_blank";a.setAttribute("aria-label","View "+(s[0]||"unnamed site")+" on OpenStreetMap");c.appendChild(a);r.appendChild(c);f.appendChild(r)});
+  stb.appendChild(f);shown=Math.min(shown+50,hit.length);more.hidden=shown>=hit.length;
+  sn.textContent=hit.length?"Showing "+shown.toLocaleString("en-GB")+" of "+hit.length.toLocaleString("en-GB")+(hit.length===1?" site":" sites"):"No sites match. Try a shorter search.";}
+function run(){const w=fold(q.value).trim().split(/\s+/).filter(Boolean),k=cc.value;hit=all.filter(s=>(!k||s[2]===k)&&w.every(x=>s[4].includes(x)));shown=0;stb.textContent="";add();}
+fetch("eu-sites.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{all=d;all.forEach(s=>s.push(fold(s[0]+" "+s[1])));q.addEventListener("input",run);cc.addEventListener("change",run);more.addEventListener("click",add);run();}).catch(()=>{sn.textContent="The list could not be loaded. You can still download the CSV below.";});
 </script>
 
 </body>
