@@ -1,5 +1,81 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Briefing 01/01/2027",
+    "url": "#",
+    "summary": "In Scotland, ministers on 8 December called in all five live large-scale data centre applications — Chapelcross, Larbert, Auchtertool, Spango Valley in Greenock and Chapelhall — and published a draft National Data Centre Framework that Public Finance Minister Hannah Mary Goodlad expects to 'significantly limit' large sites; no decisions are due before the consultation closes on 8 June 2027. In Wales, Gwelyfenai Ltd withdrew its 101-acre data centre plan beside the Menai Strait on 10 December, four days before Gwynedd councillors were due to consider it with officers recommending refusal on 16 grounds; a petition against it drew nearly 30,000 signatures. In England, Ark's £2.5bn, 200 MW scheme at Bushey, refused 8–5 by Hertsmere councillors on 26 November against officer advice, is to be considered again after 'procedural issues'. In the Nordics, Sweden's grid operator Svenska kraftnät stopped issuing connection decisions for loads of 50 MW or more from 3 December until 30 June 2027, and on 11 December Norway's parliament rejected an immediate halt but ordered the government to bring in controls before Statnett's own pause on new data centre connections ends, by 1 August 2027 at the latest. In France, the eight-town intercommunality of Plaine Commune in Seine-Saint-Denis, home to 17 data centres, voted unanimously on 15 December for a moratorium on new ones, its duration not yet stated. In Spain, Barcelona suspended new data centre licences citywide for up to a year from 18 December, with exemptions. In Germany, Vantage Data Centers abandoned its roughly €2.5bn, 160 MW Groß-Gerau campus on 8 December, hours before councillors were due to vote on reopening talks; they had refused to negotiate in February. In the Netherlands, Aalsmeer council voted 11–10 on 10 December against a permit for Eastenders B.V.'s data centre. In Poland, late-December reports drew wider attention to gmina Dobre, where councillors struck out a 90-hectare zone tied to a planned 500 MW data centre in August and later repealed the related local-plan resolution, after more than 1,300 signatures; a related case is still before an appeals body. In Ireland, US developer Avaio Digital confirmed it will close its only Irish subsidiary and not reapply for its €1.5bn Killala, Co Mayo project, whose permission was overturned on appeal in September. In Italy, the national health institute gave a negative opinion on Kryalos's data centre campus at Vimercate, with the ministry's final decision pending, and a residents' committee took the Cesate data centre plan to the Lombardy administrative court.",
+    "sources": [
+      {
+        "label": "Scottish Government — National Data Centre Framework",
+        "url": "https://www.gov.scot/news/scotlands-national-data-centre-framework/"
+      },
+      {
+        "label": "Novara Media — Scotland to 'significantly limit' large data centres",
+        "url": "https://novaramedia.com/2026/12/09/scotland-says-it-will-significantly-limit-large-scale-data-centres/"
+      },
+      {
+        "label": "Yahoo News UK (North Wales Live) — Menai Strait data centre plan withdrawn",
+        "url": "https://uk.news.yahoo.com/giant-ai-data-centre-plan-142446921.html"
+      },
+      {
+        "label": "AOL (BBC) — £2.5bn Bushey data centre refused",
+        "url": "https://www.aol.com/articles/2-5bn-data-centre-refused-164520000.html"
+      },
+      {
+        "label": "The Comet — Bushey plans to be reconsidered",
+        "url": "https://www.thecomet.net/news/26856039.rejected-2-5bn-watford-data-centre-plans-reconsidered/"
+      },
+      {
+        "label": "ArcticToday — Nordic countries curb new data centres",
+        "url": "https://www.arctictoday.com/nordic-countries-curb-new-data-centers-as-power-requests-outstrip-supply/"
+      },
+      {
+        "label": "BAHR — Regulatory update, Sweden and Norway",
+        "url": "https://bahr.no/newsletter/data-centre-regulatory-update-sweden-and-norway"
+      },
+      {
+        "label": "Dagsavisen — Storting's demands on data centres",
+        "url": "https://www.dagsavisen.no/nyheter/datasentre-stortinget-med-lang-kravliste-til-regjeringen/10680763"
+      },
+      {
+        "label": "La Clé Publique — Plaine Commune votes a moratorium",
+        "url": "https://laclepublique.fr/seine-saint-denis/articles/2026/2026-12-16-plaine-commune-moratoire-data-centers/"
+      },
+      {
+        "label": "Metrópoli Abierta — Barcelona halts new licences",
+        "url": "https://www.metropoliabierta.cat/informacio-municipal/20261218/barcelona-frena-any-llicencies-nous-centres-dades-dissenya-pla-encaixar-los-ciutat/1003742821654_0.html"
+      },
+      {
+        "label": "Stadt Groß-Gerau — Vantage withdraws from data centre",
+        "url": "https://www.gross-gerau.de/Stadt-Verwaltung/Kreisstadt-Gro%C3%9F-Gerau/Kommunale-Pressemitteilungen/Rechenzentrum-Vantage-Data-Centers-zieht-sich-zur%C3%BCck-9-Dezember-2026.php?ModID=255&FID=3411.38860.1"
+      },
+      {
+        "label": "NH Nieuws — Aalsmeer council votes against data centre",
+        "url": "https://nhnieuws.nl/nieuws/366381/aalsmeerse-gemeenteraad-stemt-tegen-datacenter-in-woonwijk-past-niet"
+      },
+      {
+        "label": "Super Biznes — Data centre blocked in gmina Dobre",
+        "url": "https://superbiz.se.pl/wiadomosci/protest-ws-data-center-w-gminie-dobre-dziwna-wrzutka-i-50-tys-zl-gotowka-aa-G8Nk-EC8m-vS3h.html"
+      },
+      {
+        "label": "Gmina Dobre — council resolution of 27 August 2026",
+        "url": "https://bip.gminadobre.pl/wp-content/uploads/2026/09/Uchwala-nr-XVII.161.2026w-sprawie-uchwalenia-planu-ogolnego-gminy-Dobre.pdf"
+      },
+      {
+        "label": "The Irish Times — Avaio Digital to exit Ireland",
+        "url": "https://www.irishtimes.com/business/2026/12/07/us-data-centre-developer-exiting-ireland-after-dropping-15bn-mayo-project-opposed-by-author-sally-rooney/"
+      },
+      {
+        "label": "Quindicinews — Negative health opinion on Vimercate",
+        "url": "https://quindicinews.it/2026/12/30/data-center-a-vimercate-parere-negativo-dellistituto-superiore-di-sanita/"
+      },
+      {
+        "label": "Il Saronno — Cesate appeal filed",
+        "url": "https://ilsaronno.it/2026/12/11/data-center-cesate-depositato-il-ricorso-al-tar-contro-il-piano-attuativo"
+      }
+    ]
+  },
+  {
     "date": "2026-10-01",
     "title": "Briefing 01/10/2026",
     "url": "#",

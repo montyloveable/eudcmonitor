@@ -1,23 +1,23 @@
 {
-  "updated": "2026-10-01",
+  "updated": "2027-01-01",
   "countries": [
     {
       "code": "IE",
       "x": 118,
       "y": 170,
-      "count": 3
+      "count": 4
     },
     {
       "code": "UK",
       "x": 202,
       "y": 150,
-      "count": 7
+      "count": 9
     },
     {
       "code": "NL",
       "x": 266,
       "y": 200,
-      "count": 2
+      "count": 3
     },
     {
       "code": "DE",
@@ -29,19 +29,19 @@
       "code": "FR",
       "x": 250,
       "y": 280,
-      "count": 11
+      "count": 12
     },
     {
       "code": "ES",
       "x": 178,
       "y": 368,
-      "count": 3
+      "count": 4
     },
     {
       "code": "IT",
       "x": 352,
       "y": 368,
-      "count": 1
+      "count": 3
     },
     {
       "code": "DK",
@@ -53,13 +53,19 @@
       "code": "SE",
       "x": 365,
       "y": 68,
-      "count": 1
+      "count": 2
     },
     {
       "code": "PL",
       "x": 400,
       "y": 210,
-      "count": 2
+      "count": 3
+    },
+    {
+      "code": "NO",
+      "x": 312,
+      "y": 78,
+      "count": 1
     }
   ]
 }
