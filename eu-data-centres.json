@@ -1,0 +1,198 @@
+{
+ "updated": "2027-01-01",
+ "sources": {
+  "estimated_reporting": "https://op.europa.eu/o/opportal-service/download-handler?identifier=83be4c3e-5c79-11f0-a9d0-01aa75ed71a1&format=PDF&language=en&productionSystem=cellar",
+  "osm": "https://kuldeep.cc/data/datacenters/existing"
+ },
+ "countries": [
+  {
+   "country": "Austria",
+   "code": "AT",
+   "estimated": 47,
+   "reporting": 11,
+   "osm": 15
+  },
+  {
+   "country": "Belgium",
+   "code": "BE",
+   "estimated": 48,
+   "reporting": 16,
+   "osm": 43
+  },
+  {
+   "country": "Bulgaria",
+   "code": "BG",
+   "estimated": 30,
+   "reporting": 3,
+   "osm": 7
+  },
+  {
+   "country": "Croatia",
+   "code": "HR",
+   "estimated": 19,
+   "reporting": 1,
+   "osm": 13
+  },
+  {
+   "country": "Cyprus",
+   "code": "CY",
+   "estimated": 18,
+   "reporting": 0,
+   "osm": null
+  },
+  {
+   "country": "Czechia",
+   "code": "CZ",
+   "estimated": 50,
+   "reporting": 0,
+   "osm": 23
+  },
+  {
+   "country": "Denmark",
+   "code": "DK",
+   "estimated": 58,
+   "reporting": 17,
+   "osm": 22
+  },
+  {
+   "country": "Estonia",
+   "code": "EE",
+   "estimated": 12,
+   "reporting": 0,
+   "osm": 1
+  },
+  {
+   "country": "Finland",
+   "code": "FI",
+   "estimated": 72,
+   "reporting": 25,
+   "osm": 32
+  },
+  {
+   "country": "France",
+   "code": "FR",
+   "estimated": 264,
+   "reporting": 133,
+   "osm": 361
+  },
+  {
+   "country": "Germany",
+   "code": "DE",
+   "estimated": 456,
+   "reporting": 335,
+   "osm": 283
+  },
+  {
+   "country": "Greece",
+   "code": "GR",
+   "estimated": 20,
+   "reporting": 6,
+   "osm": 8
+  },
+  {
+   "country": "Hungary",
+   "code": "HU",
+   "estimated": 19,
+   "reporting": 1,
+   "osm": 22
+  },
+  {
+   "country": "Ireland",
+   "code": "IE",
+   "estimated": 123,
+   "reporting": 18,
+   "osm": 94
+  },
+  {
+   "country": "Italy",
+   "code": "IT",
+   "estimated": 178,
+   "reporting": 23,
+   "osm": 67
+  },
+  {
+   "country": "Latvia",
+   "code": "LV",
+   "estimated": 25,
+   "reporting": 1,
+   "osm": 5
+  },
+  {
+   "country": "Lithuania",
+   "code": "LT",
+   "estimated": 18,
+   "reporting": 3,
+   "osm": 5
+  },
+  {
+   "country": "Luxembourg",
+   "code": "LU",
+   "estimated": 14,
+   "reporting": 2,
+   "osm": 10
+  },
+  {
+   "country": "Malta",
+   "code": "MT",
+   "estimated": 8,
+   "reporting": 1,
+   "osm": null
+  },
+  {
+   "country": "Netherlands",
+   "code": "NL",
+   "estimated": 192,
+   "reporting": 85,
+   "osm": 156
+  },
+  {
+   "country": "Poland",
+   "code": "PL",
+   "estimated": 87,
+   "reporting": 36,
+   "osm": 29
+  },
+  {
+   "country": "Portugal",
+   "code": "PT",
+   "estimated": 42,
+   "reporting": 4,
+   "osm": 16
+  },
+  {
+   "country": "Romania",
+   "code": "RO",
+   "estimated": 59,
+   "reporting": 0,
+   "osm": 5
+  },
+  {
+   "country": "Slovakia",
+   "code": "SK",
+   "estimated": 13,
+   "reporting": 0,
+   "osm": 5
+  },
+  {
+   "country": "Slovenia",
+   "code": "SI",
+   "estimated": 21,
+   "reporting": 0,
+   "osm": 3
+  },
+  {
+   "country": "Spain",
+   "code": "ES",
+   "estimated": 165,
+   "reporting": 42,
+   "osm": 47
+  },
+  {
+   "country": "Sweden",
+   "code": "SE",
+   "estimated": 103,
+   "reporting": 7,
+   "osm": 32
+  }
+ ]
+}
