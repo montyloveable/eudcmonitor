@@ -76,6 +76,50 @@
     ]
   },
   {
+    "date": "2027-01-01",
+    "title": "Catch-up: October–November 2026",
+    "url": "#",
+    "summary": "This catch-up covers October and November 2026, when no briefing was published. In Ireland, Waterford City and County Council on 15 October refused Echelon's 203 MW data centre and energy scheme at Kilmeaden, citing concerns including electricity supply, flooding and visual intrusion, after hundreds of objections. In Finland, the supervisory agency LVV in October told a company representing Google to suspend preparatory work at Muhos and Kajaani until environmental impact assessments are complete; it is also looking at whether forest was cleared without the required assessment, and Google said it 'fell short of our own high standards'. On 7 November around 2,000 people marched in Dublin in what was described as Ireland's first national protest against data centres, and on 14 November thousands marched through Edinburgh to Holyrood. The Dublin march was part of two days of coordinated action across Europe, during which activists entered the construction site of a data centre for Microsoft in Amsterdam and residents protested outside the Polish parliament in Warsaw. In Norway, grid operator Statnett on 9 November paused new grid reservations for data centres, until 1 August 2027 at the latest, and on 10 November the state administrator ruled the municipal approval of GreenScale's €2.4bn data centre in Sirdal invalid. In Belgium, Walloon inspectors on 26 November ordered Google to stop work on a nearly finished building of about 30,000 m² at Aiseau-Presles, after Greenpeace challenged its permit; an appeal by Google is due before the Council of State on 7 January.",
+    "sources": [
+      {
+        "label": "Irish Examiner — Kilmeaden refused",
+        "url": "https://www.irishexaminer.com/news/munster/arid-41925148.html"
+      },
+      {
+        "label": "Euronews — Finland pauses Google sites",
+        "url": "https://www.euronews.com/2026/10/07/finland-orders-pause-on-google-ai-data-centre-over-environmental-concerns"
+      },
+      {
+        "label": "RTÉ — Dublin protest",
+        "url": "https://www.rte.ie/news/dublin/2026/1107/1598353-data-centres-protest/"
+      },
+      {
+        "label": "Resultsense — Edinburgh march",
+        "url": "https://www.resultsense.com/news/2026-11-16-edinburgh-march-against-ai-data-centres/"
+      },
+      {
+        "label": "POV International — protests across Europe",
+        "url": "https://pov.international/protester-mod-datacentre-breder-sig-i-europa/"
+      },
+      {
+        "label": "Warszawa Nasze Miasto — protest at the Sejm",
+        "url": "https://warszawa.naszemiasto.pl/protest-przed-sejmem-w-warszawie-mieszkancy-sprzeciwiaja-sie-budowie-gigantycznej-serwerowni/ar/c1p2-29504765"
+      },
+      {
+        "label": "Statnett — temporary pause",
+        "url": "https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/midlertidige-tiltak-for-fortsatt-forsvarlig-systemdrift/"
+      },
+      {
+        "label": "Euronews — Sirdal approval invalid",
+        "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre"
+      },
+      {
+        "label": "RTBF — Google site stopped in Wallonia",
+        "url": "https://www.rtbf.be/article/google-interrompt-les-travaux-de-son-second-data-center-sur-le-chantier-de-farciennes-aiseau-presles-11821782"
+      }
+    ]
+  },
+  {
     "date": "2026-10-01",
     "title": "Briefing 01/10/2026",
     "url": "#",
